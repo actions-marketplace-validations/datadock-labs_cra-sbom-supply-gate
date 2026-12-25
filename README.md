@@ -121,3 +121,8 @@ Exit codes: `0` pass · `1` policy failure · `2` usage/configuration/runtime er
 ## License
 
 MIT — Copyright (c) 2026 DataDock Labs.
+
+## Companion IDE Tools (DataDock Labs)
+
+- **JetBrains IDEs (Free, Offline):** [EU CRA SBOM & License Auditor on JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37727-eu-cra-sbom--license-auditor)
+- **VS Code & `stdio` MCP (Free, Offline):** [AI-Agent Safety Rail & Policy Workbench on VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=datadock-labs.ai-agent-safety-rail)

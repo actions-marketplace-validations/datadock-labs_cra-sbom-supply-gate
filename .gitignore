@@ -1,0 +1,14 @@
+node_modules/
+coverage/
+dist/
+build/
+*.log
+*.sarif
+*.sbom.json
+*.cdx.json
+*.spdx.json
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

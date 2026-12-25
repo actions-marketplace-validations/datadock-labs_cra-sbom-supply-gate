@@ -1,0 +1,47 @@
+{
+  "name": "@datadock-labs/cra-sbom-supply-gate",
+  "version": "1.0.0",
+  "description": "Deterministic EU CRA SBOM (CycloneDX 1.6 & SPDX 2.3), license, and AI-slopsquatting supply-chain policy gate. Zero dependencies, zero API keys, zero egress.",
+  "type": "module",
+  "license": "MIT",
+  "author": "DataDock Labs",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "cra-sbom-gate": "./bin/cra-sbom-gate.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "eu-cra",
+    "sbom",
+    "cyclonedx",
+    "spdx",
+    "supply-chain",
+    "slopsquatting",
+    "typosquatting",
+    "license-compliance",
+    "sarif",
+    "github-action",
+    "zero-dependencies"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/datadock-labs/cra-sbom-supply-gate.git"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
